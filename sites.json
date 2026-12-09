@@ -1,0 +1,12 @@
+{
+  "conbini": {
+    "property_id": "555949936",
+    "path_regex": "^/items/[^/?#]+(\\.html)?(/|[?#].*)?$",
+    "size": 20
+  },
+  "fastfood": {
+    "property_id": "558032507",
+    "path_regex": "^/items/[^/?#]+(\\.html)?(/|[?#].*)?$",
+    "size": 20
+  }
+}
