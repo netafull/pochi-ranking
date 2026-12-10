@@ -8,5 +8,25 @@
     "property_id": "558032507",
     "path_regex": "^/items/[^/?#]+(\\.html)?(/|[?#].*)?$",
     "size": 20
+  },
+  "cafe": {
+    "property_id": "562282489",
+    "path_regex": "^/items/[^/?#]+(\\.html)?(/|[?#].*)?$",
+    "size": 20
+  },
+  "sushi": {
+    "property_id": "562289557",
+    "path_regex": "^/items/[^/?#]+(\\.html)?(/|[?#].*)?$",
+    "size": 20
+  },
+  "cupmen": {
+    "property_id": "562492925",
+    "path_regex": "^/items/[^/?#]+(\\.html)?(/|[?#].*)?$",
+    "size": 20
+  },
+  "famires": {
+    "property_id": "565564398",
+    "path_regex": "^/items/[^/?#]+(\\.html)?(/|[?#].*)?$",
+    "size": 20
   }
 }
