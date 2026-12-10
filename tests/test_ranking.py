@@ -109,7 +109,7 @@ class SitesFileTest(unittest.TestCase):
         path = os.path.join(os.path.dirname(__file__), "..", "sites.json")
         with open(path, encoding="utf-8") as f:
             sites = json.load(f)
-        self.assertEqual(set(sites), {"conbini", "fastfood"})
+        self.assertEqual(set(sites), {"conbini", "fastfood", "cafe", "sushi", "cupmen", "famires"})
         for s in sites.values():
             self.assertTrue(s["property_id"].isdigit())
             self.assertEqual(s["size"], 20)

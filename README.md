@@ -47,7 +47,7 @@ GA4 の直近7日で、よく見られたページの順位だけを JSON で返
 2. そのGA4プロパティに、サービスアカウント `pochi-ranking@manga-rss.iam.gserviceaccount.com` を「閲覧者」で追加
 3. 再デプロイ
 
-現在の `path_regex` は conbini・fastfood とも `/items/<チェーン>-<id>.html` の形に合わせています。
+現在の `path_regex` は conbini・fastfood・cafe・sushi・cupmen・famires とも `/items/<チェーン>-<id>.html` の形に合わせています。
 
 ## デプロイ（オーナーの確認後に実行）
 
